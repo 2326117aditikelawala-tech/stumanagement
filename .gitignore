@@ -1,0 +1,11 @@
+#log fils
+.log
+
+#node modules fiels
+.node_modules/
+
+#env fiels
+.env
+
+#bulid files
+bulid/
